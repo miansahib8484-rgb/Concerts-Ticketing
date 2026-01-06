@@ -1,0 +1,269 @@
+/* --- Global Styles --- */
+:root {
+    --color-dark: #1e1e1e; /* Dark background color, slightly lighter than pure black */
+    --color-text-light: #f0f0f0; /* Light text color */
+    --color-accent: #ff471a; /* Vibrant reddish-orange accent color */
+    --color-form-bg: #2b2b2b; /* Background for the form box */
+    --color-input-bg: #3c3c3c; /* Background for input fields */
+    --font-family: 'Inter', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--color-dark);
+    color: var(--color-text-light);
+    line-height: 1.6;
+    /* Optional: Add a dark background image similar to the original site */
+    background-image: url('placeholder_dark_background.jpg'); /* Replace with your image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Header & Navigation Styles (Copied from the provided image) --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgba(30, 30, 30, 0.8); /* Semi-transparent dark header */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-text-light);
+}
+
+nav a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--color-accent);
+}
+
+.btn-sign-in {
+    /* The Sign In button in the original image is usually a simple link/text, 
+       but keeping this class for consistency in case a button style is needed later. */
+    border: none;
+    padding: 0;
+}
+
+/* --- Authentication Container Styles --- */
+.auth-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px 40px; /* Add padding to account for fixed header */
+}
+
+.form-box {
+    background-color: var(--color-form-bg);
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* --- Tab Styles (Sign In / Sign Up Switch) --- */
+.tab-header {
+    display: flex;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--color-input-bg);
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 15px 10px;
+    background: none;
+    border: none;
+    color: var(--color-text-light);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.3s, border-bottom 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+.tab-btn:hover {
+    color: var(--color-accent);
+}
+
+.tab-btn.active {
+    color: var(--color-accent);
+    border-bottom: 2px solid var(--color-accent);
+}
+
+/* --- Form Styles --- */
+.auth-form {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.auth-form.active-form {
+    display: block;
+    opacity: 1;
+}
+
+.auth-form h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.input-group input[type="email"],
+.input-group input[type="password"],
+.input-group input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-input-bg);
+    color: var(--color-text-light);
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.input-group input:focus {
+    border: 2px solid var(--color-accent);
+}
+
+/* Placeholder color for dark theme */
+::placeholder {
+    color: #a0a0a0;
+    opacity: 1;
+}
+
+/* --- Checkbox and Links --- */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.checkbox-group label {
+    margin-left: 8px;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.forgot-password {
+    display: block;
+    text-align: center;
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.forgot-password:hover {
+    color: var(--color-accent);
+}
+
+/* --- Buttons --- */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--color-accent);
+    color: var(--color-text-light);
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    text-transform: uppercase;
+}
+
+.submit-btn:hover {
+    background-color: #ff6633; /* Slightly lighter shade for hover */
+    transform: translateY(-1px);
+}
+
+/* --- Social Login Buttons --- */
+.or-separator {
+    text-align: center;
+    margin: 25px 0;
+    position: relative;
+    font-size: 14px;
+    color: #a0a0a0;
+}
+
+.or-separator::before,
+.or-separator::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #4a4a4a;
+}
+
+.or-separator::before {
+    left: 0;
+}
+
+.or-separator::after {
+    right: 0;
+}
+
+.social-login-btn {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #4a4a4a;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+    background-color: var(--color-input-bg);
+    color: var(--color-text-light);
+}
+
+.social-login-btn.google:hover {
+    background-color: #4285F4;
+    border-color: #4285F4;
+    color: white;
+}
+
+.social-login-btn.facebook:hover {
+    background-color: #1877F2;
+    border-color: #1877F2;
+    color: white;
+}

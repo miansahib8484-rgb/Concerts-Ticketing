@@ -1,0 +1,708 @@
+/* Venue Detail Page Styles */
+
+/* Hidden checkboxes */
+.follow-checkbox {
+    display: none;
+}
+
+/* Venue Hero Section */
+.venue-hero {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.venue-hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.venue-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7));
+    z-index: 1;
+}
+
+.venue-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 30px 50px;
+    color: white;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.breadcrumb {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: white;
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.breadcrumb a:hover {
+    opacity: 1;
+}
+
+.breadcrumb span {
+    color: white;
+}
+
+.venue-hero-info {
+    display: flex;
+    gap: 30px;
+    align-items: flex-end;
+}
+
+.venue-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 4px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.venue-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.venue-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.venue-location {
+    font-size: 18px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.venue-stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 25px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #4ECDC4;
+}
+
+.stat-label {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.venue-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background: #FF6B6B;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    background: #ff5252;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 15px 35px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #000;
+}
+
+.btn-large {
+    padding: 15px 35px;
+}
+
+.btn-block {
+    width: 100%;
+    display: block;
+    text-align: center;
+}
+
+.btn-outline {
+    background: white;
+    color: #000;
+    border: 2px solid #e0e0e0;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-outline:hover {
+    border-color: #4ECDC4;
+    color: #4ECDC4;
+}
+
+/* Follow button toggle */
+#follow-venue:checked + .btn-primary::after {
+    content: 'ing';
+}
+
+#follow-venue:checked + .btn-primary {
+    background: #000;
+}
+
+/* Venue Details Section */
+.venue-details-section {
+    padding: 50px;
+    background: white;
+}
+
+.venue-details-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+}
+
+.venue-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.content-card {
+    background: #f9f9f9;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.content-card h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #000;
+}
+
+.content-card h3 {
+    font-size: 20px;
+    margin: 25px 0 15px;
+    font-weight: 600;
+    color: #000;
+}
+
+.content-card p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.content-card ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.content-card li {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Venue Types */
+.venue-types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.type-badge {
+    background: #4ECDC4;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Facilities Grid */
+.facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.facility-item {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.facility-item:hover {
+    transform: translateY(-5px);
+}
+
+.facility-icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.facility-item h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #000;
+}
+
+.facility-item p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* Venue Events List */
+.venue-events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.venue-event-item {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.venue-event-item:hover {
+    transform: translateX(5px);
+}
+
+.venue-event-item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.venue-event-info {
+    flex: 1;
+}
+
+.venue-event-info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #000;
+}
+
+.event-date {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.event-price {
+    font-size: 16px;
+    color: #FF6B6B;
+    font-weight: 700;
+}
+
+.venue-event-item .btn-primary {
+    padding: 12px 25px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Sidebar */
+.venue-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.sidebar-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.sidebar-card h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #000;
+}
+
+/* Map Placeholder */
+.map-placeholder {
+    margin-bottom: 15px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.map-placeholder img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.address {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Info Items */
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-size: 14px;
+    color: #666;
+}
+
+.info-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+}
+
+/* Contact Items */
+.contact-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.contact-item:last-child {
+    margin-bottom: 0;
+}
+
+.contact-icon {
+    font-size: 24px;
+}
+
+.contact-label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.contact-value {
+    font-size: 14px;
+    color: #000;
+    font-weight: 500;
+}
+
+/* Share Buttons */
+.share-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.share-btn {
+    padding: 12px 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 25px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+    transition: all 0.3s;
+    text-decoration: none;
+    color: #000;
+    display: block;
+}
+
+.share-btn:hover {
+    border-color: #4ECDC4;
+    background: #f0f9f8;
+}
+
+/* Similar Venues Section */
+.section {
+    padding: 50px;
+    background: #f9f9f9;
+}
+
+.section h2 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.venues-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    max-width: 1400px;
+}
+
+.venue-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.venue-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.venue-card .venue-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    overflow: hidden;
+    border: 3px solid #f0f0f0;
+}
+
+.venue-card .venue-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.venue-name {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.venue-followers {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.follow-btn {
+    padding: 10px 30px;
+    border: 2px solid #000;
+    border-radius: 25px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.follow-btn:hover {
+    background: #000;
+    color: white;
+}
+
+#follow-similar-1:checked + .follow-btn,
+#follow-similar-2:checked + .follow-btn,
+#follow-similar-3:checked + .follow-btn,
+#follow-similar-4:checked + .follow-btn,
+#follow-similar-5:checked + .follow-btn {
+    background: #000;
+    color: white;
+}
+
+#follow-similar-1:checked + .follow-btn::after,
+#follow-similar-2:checked + .follow-btn::after,
+#follow-similar-3:checked + .follow-btn::after,
+#follow-similar-4:checked + .follow-btn::after,
+#follow-similar-5:checked + .follow-btn::after {
+    content: 'ing';
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .venue-details-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .facilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .venues-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .venue-hero {
+        height: 400px;
+    }
+    
+    .venue-hero-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .venue-text h1 {
+        font-size: 36px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .venues-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .venue-hero-content {
+        padding: 20px;
+    }
+    
+    .venue-text h1 {
+        font-size: 28px;
+    }
+    
+    .venue-stats {
+        gap: 20px;
+    }
+    
+    .venue-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .venue-actions .btn-primary,
+    .venue-actions .btn-secondary {
+        width: 100%;
+    }
+    
+    .venue-details-section {
+        padding: 30px 20px;
+    }
+    
+    .content-card {
+        padding: 25px;
+    }
+    
+    .facilities-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .venue-event-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .venue-event-item .btn-primary {
+        width: 100%;
+    }
+    
+    .venues-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .venue-stats {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .venues-grid {
+        grid-template-columns: 1fr;
+    }
+}

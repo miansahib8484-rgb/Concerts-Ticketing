@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoes of Euphoria - Event Details | Ticketist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="event-detail.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Ticketist</div>
+        <div class="nav-links">
+            <a href="index.html">Browse events</a>
+            <a href="#">Help</a>
+            <button class="sign-in-btn">Sign in</button>
+        </div>
+    </nav>
+
+    <!-- Event Hero Section -->
+    <section class="event-hero">
+        <div class="event-hero-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="#">Concerts</a> / <span>Echoes of Euphoria</span>
+            </div>
+            <div class="event-hero-main">
+                <div class="event-hero-image">
+                    <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&h=600&fit=crop" alt="Echoes of Euphoria Concert">
+                    <input type="checkbox" id="hero-favorite" class="favorite-checkbox">
+                    <label for="hero-favorite" class="hero-favorite-btn">♡</label>
+                </div>
+                <div class="event-hero-info">
+                    <div class="event-badge">Concert</div>
+                    <h1>Echoes of Euphoria (DE)</h1>
+                    <div class="event-meta">
+                        <div class="meta-item">
+                            <span class="meta-icon">📅</span>
+                            <div>
+                                <div class="meta-label">Date & Time</div>
+                                <div class="meta-value">Thursday, August 17, 2023 at 8:00 PM</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">📍</span>
+                            <div>
+                                <div class="meta-label">Location</div>
+                                <div class="meta-value">Ber City Stadium, Berlin, Germany</div>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">💰</span>
+                            <div>
+                                <div class="meta-label">Price Range</div>
+                                <div class="meta-value">€45 - €150</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-actions">
+                        <a href="#ticket-section" class="btn-primary btn-large">Get Tickets</a>
+                        <button class="btn-secondary btn-large">Share Event</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section class="event-details-section">
+        <div class="event-details-container">
+            <div class="event-main-content">
+                <!-- About Event -->
+                <div class="content-card">
+                    <h2>About this event</h2>
+                    <p>Get ready for an unforgettable night of music as Echoes of Euphoria brings their electrifying performance to Berlin! This German powerhouse has been taking Europe by storm with their unique blend of electronic and live instrumentation.</p>
+                    
+                    <p>Experience their latest album "Neon Dreams" performed live for the first time, featuring chart-topping hits like "Midnight Pulse" and "Electric Soul". The show promises stunning visual effects, pyrotechnics, and a state-of-the-art sound system that will transport you to another dimension.</p>
+                    
+                    <h3>What to Expect:</h3>
+                    <ul>
+                        <li>2+ hours of non-stop music</li>
+                        <li>Full band performance with live vocals</li>
+                        <li>Spectacular light show and visual effects</li>
+                        <li>Special guest appearances</li>
+                        <li>Exclusive merchandise available at the venue</li>
+                    </ul>
+
+                    <h3>Important Information:</h3>
+                    <ul>
+                        <li>Doors open at 7:00 PM</li>
+                        <li>Show starts at 8:00 PM sharp</li>
+                        <li>Age restriction: 16+ (under 18 must be accompanied by an adult)</li>
+                        <li>No professional cameras or recording devices</li>
+                        <li>Food and beverages available for purchase</li>
+                    </ul>
+                </div>
+
+                <!-- Venue Information -->
+                <div class="content-card">
+                    <h2>Venue</h2>
+                    <div class="venue-info">
+                        <img src="https://images.unsplash.com/photo-1519167758481-83f29da8c17e?w=600&h=300&fit=crop" alt="Ber City Stadium">
+                        <div class="venue-details">
+                            <h3>Ber City Stadium</h3>
+                            <p class="venue-address">📍 Olympischer Platz 3, 14053 Berlin, Germany</p>
+                            <p class="venue-capacity">Capacity: 25,000 people</p>
+                            <a href="#" class="btn-outline">View on Map</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist Information -->
+                <div class="content-card">
+                    <h2>About the Artist</h2>
+                    <div class="artist-info">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=150&h=150&fit=crop" alt="Echoes of Euphoria">
+                        <div class="artist-details">
+                            <h3>Echoes of Euphoria</h3>
+                            <p>Echoes of Euphoria is a groundbreaking electronic music collective from Berlin, known for their immersive live performances and innovative sound design. Formed in 2018, the group has released three studio albums and performed at major festivals across Europe.</p>
+                            <div class="artist-stats">
+                                <div class="stat">
+                                    <span class="stat-number">2.5M</span>
+                                    <span class="stat-label">Monthly Listeners</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">50+</span>
+                                    <span class="stat-label">Shows This Year</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">3</span>
+                                    <span class="stat-label">Albums Released</span>
+                                </div>
+                            </div>
+                            <input type="checkbox" id="follow-artist" class="follow-checkbox">
+                            <label for="follow-artist" class="follow-btn">Follow Artist</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="event-sidebar">
+                <!-- Ticket Selection -->
+                <div class="sidebar-card ticket-card" id="ticket-section">
+                    <h3>Select Tickets</h3>
+                    <form action="/checkout" method="POST">
+                        <div class="ticket-option">
+                            <div class="ticket-info">
+                                <div class="ticket-type">General Admission</div>
+                                <div class="ticket-price">€45.00</div>
+                            </div>
+                            <div class="ticket-quantity">
+                                <input type="number" name="general_qty" value="0" min="0" max="10" class="qty-input">
+                            </div>
+                        </div>
+                        <div class="ticket-option">
+                            <div class="ticket-info">
+                                <div class="ticket-type">VIP Standing</div>
+                                <div class="ticket-price">€85.00</div>
+                            </div>
+                            <div class="ticket-quantity">
+                                <input type="number" name="vip_qty" value="0" min="0" max="10" class="qty-input">
+                            </div>
+                        </div>
+                        <div class="ticket-option">
+                            <div class="ticket-info">
+                                <div class="ticket-type">Premium Seating</div>
+                                <div class="ticket-price">€150.00</div>
+                            </div>
+                            <div class="ticket-quantity">
+                                <input type="number" name="premium_qty" value="0" min="0" max="10" class="qty-input">
+                            </div>
+                        </div>
+                        <div class="ticket-total">
+                            <div class="total-label">Total</div>
+                            <div class="total-price">€0.00</div>
+                        </div>
+                        <a href="checkout-step1.html" class="btn-primary btn-block">Proceed to Checkout</a>
+                    </form>
+                </div>
+
+                <!-- Event Organizer -->
+                <div class="sidebar-card">
+                    <h3>Organized by</h3>
+                    <div class="organizer-info">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=80&h=80&fit=crop" alt="Live Nation">
+                        <div>
+                            <div class="organizer-name">Live Nation Events</div>
+                            <div class="organizer-followers">12.5K followers</div>
+                        </div>
+                    </div>
+                    <input type="checkbox" id="follow-organizer" class="follow-checkbox">
+                    <label for="follow-organizer" class="btn-outline btn-block follow-btn">Follow Organizer</label>
+                </div>
+
+                <!-- Share Event -->
+                <div class="sidebar-card">
+                    <h3>Share this event</h3>
+                    <div class="share-buttons">
+                        <a href="#" class="share-btn">📘 Facebook</a>
+                        <a href="#" class="share-btn">🐦 Twitter</a>
+                        <a href="#" class="share-btn">📧 Email</a>
+                        <a href="#" class="share-btn">🔗 Copy Link</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similar Events -->
+    <section class="section">
+        <h2 style="margin-bottom: 30px;">Similar Events You Might Like</h2>
+        <div class="events-grid">
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=400&h=300&fit=crop" alt="Concert">
+                    <input type="checkbox" id="fav-1" class="favorite-checkbox">
+                    <label for="fav-1" class="favorite-btn">♡</label>
+                </div>
+                <div class="event-details">
+                    <div class="event-title">Sonic Fusion (AUS)</div>
+                    <div class="event-info">Park Clubhouse • 19/09/2023</div>
+                    <a href="#" class="buy-btn">Buy tickets</a>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&h=300&fit=crop" alt="Concert">
+                    <input type="checkbox" id="fav-2" class="favorite-checkbox">
+                    <label for="fav-2" class="favorite-btn">♡</label>
+                </div>
+                <div class="event-details">
+                    <div class="event-title">Black Velvet Riot (BE)</div>
+                    <div class="event-info">Upbeat Lounge • 19/09/2023</div>
+                    <a href="#" class="buy-btn">Buy tickets</a>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=400&h=300&fit=crop" alt="Concert">
+                    <input type="checkbox" id="fav-3" class="favorite-checkbox">
+                    <label for="fav-3" class="favorite-btn">♡</label>
+                </div>
+                <div class="event-details">
+                    <div class="event-title">Atomic Rebellion (UK)</div>
+                    <div class="event-info">Blaze Hall • 23/08/2023</div>
+                    <a href="#" class="buy-btn">Buy tickets</a>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=400&h=300&fit=crop" alt="Concert">
+                    <input type="checkbox" id="fav-4" class="favorite-checkbox">
+                    <label for="fav-4" class="favorite-btn">♡</label>
+                </div>
+                <div class="event-details">
+                    <div class="event-title">Neon Nights Festival</div>
+                    <div class="event-info">Central Park • 25/08/2023</div>
+                    <a href="#" class="buy-btn">Buy tickets</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <div class="newsletter-left">
+                <h2>Stay in touch with us</h2>
+                <form action="/subscribe" method="POST" class="newsletter-form">
+                    <input type="email" name="email" placeholder="Your email address" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">→</button>
+                </form>
+                <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">📷</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>About us</h3>
+                    <a href="#">About</a>
+                    <a href="#">Press</a>
+                    <a href="#">Media Kit</a>
+                    <a href="#">Careers</a>
+                    <a href="#">News</a>
+                    <a href="#">Support</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Snapchat</a>
+                </div>
+                <div class="footer-column">
+                    <h3>For organizers</h3>
+                    <a href="#">Partnership</a>
+                    <a href="#">Collaboration</a>
+                    <a href="#">List your event</a>
+                    <a href="#">For businesses</a>
+                    <a href="#">Business support</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-brand">Ticketist</div>
+    </footer>
+</body>
+</html>

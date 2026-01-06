@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concerts | Ticketist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Ticketist</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="broswe-events.html">Browse events</a>
+            <a href="help.html">Help</a>
+            <button class="sign-in-btn">Sign in</button>
+        </div>
+    </nav>
+
+    <!-- Category Hero -->
+    <section class="category-hero">
+        <div class="category-hero-content">
+            <span class="hero-icon">🎵</span>
+            <h1>Concerts</h1>
+            <p>Discover the best live music performances and concerts near you</p>
+        </div>
+    </section>
+
+    <!-- Filters and Events -->
+    <section class="category-content">
+        <div class="category-container">
+            <!-- Filters Sidebar -->
+            <div class="category-filters">
+                <h3>Filter Events</h3>
+                
+                <div class="filter-group">
+                    <h4>Date</h4>
+                    <label class="filter-radio">
+                        <input type="radio" name="date" value="today" checked>
+                        <span>Today</span>
+                    </label>
+                    <label class="filter-radio">
+                        <input type="radio" name="date" value="tomorrow">
+                        <span>Tomorrow</span>
+                    </label>
+                    <label class="filter-radio">
+                        <input type="radio" name="date" value="this-week">
+                        <span>This Week</span>
+                    </label>
+                    <label class="filter-radio">
+                        <input type="radio" name="date" value="this-month">
+                        <span>This Month</span>
+                    </label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <label class="filter-checkbox">
+                        <input type="checkbox" name="price" value="free">
+                        <span>Free</span>
+                    </label>
+                    <label class="filter-checkbox">
+                        <input type="checkbox" name="price" value="0-50">
+                        <span>€0 - €50</span>
+                    </label>
+                    <label class="filter-checkbox">
+                        <input type="checkbox" name="price" value="50-100">
+                        <span>€50 - €100</span>
+                    </label>
+                    <label class="filter-checkbox">
+                        <input type="checkbox" name="price" value="100+">
+                        <span>€100+</span>
+                    </label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Location</h4>
+                    <select class="location-select">
+                        <option value="">All Locations</option>
+                        <option value="london">London</option>
+                        <option value="berlin">Berlin</option>
+                        <option value="paris">Paris</option>
+                        <option value="madrid">Madrid</option>
+                    </select>
+                </div>
+
+                <button class="btn-primary btn-block">Apply Filters</button>
+            </div>
+
+            <!-- Events Grid -->
+            <div class="category-events">
+                <div class="category-header">
+                    <h2>All Concert Events</h2>
+                    <select class="sort-select">
+                        <option value="date">Sort by Date</option>
+                        <option value="popular">Most Popular</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+
+                <div class="events-grid">
+                    <!-- Event Card 1 -->
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=400&h=300&fit=crop" alt="Concert">
+                            <input type="checkbox" id="cat-fav-1" class="favorite-checkbox">
+                            <label for="cat-fav-1" class="favorite-btn">♡</label>
+                            <span class="event-badge">Concert</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="event-title">Echoes of Euphoria (DE)</div>
+                            <div class="event-info">📍 Ber City Stadium<br>📅 Aug 17, 2023 • 8:00 PM</div>
+                            <div class="event-price">€45 - €150</div>
+                            <a href="event-detail.html" class="buy-btn">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 2 -->
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=400&h=300&fit=crop" alt="Concert">
+                            <input type="checkbox" id="cat-fav-2" class="favorite-checkbox">
+                            <label for="cat-fav-2" class="favorite-btn">♡</label>
+                            <span class="event-badge">Concert</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="event-title">Sonic Fusion (AUS)</div>
+                            <div class="event-info">📍 Park Clubhouse<br>📅 Sep 19, 2023 • 9:00 PM</div>
+                            <div class="event-price">€55 - €120</div>
+                            <a href="event-detail.html" class="buy-btn">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 3 -->
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&h=300&fit=crop" alt="Concert">
+                            <input type="checkbox" id="cat-fav-3" class="favorite-checkbox">
+                            <label for="cat-fav-3" class="favorite-btn">♡</label>
+                            <span class="event-badge">Concert</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="event-title">Black Velvet Riot (BE)</div>
+                            <div class="event-info">📍 Upbeat Lounge<br>📅 Sep 19, 2023 • 10:00 PM</div>
+                            <div class="event-price">€40 - €90</div>
+                            <a href="event-detail.html" class="buy-btn">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 4 -->
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=400&h=300&fit=crop" alt="Concert">
+                            <input type="checkbox" id="cat-fav-4" class="favorite-checkbox">
+                            <label for="cat-fav-4" class="favorite-btn">♡</label>
+                            <span class="event-badge">Concert</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="event-title">Atomic Rebellion (UK)</div>
+                            <div class="event-info">📍 Blaze Hall<br>📅 Aug 23, 2023 • 7:30 PM</div>
+                            <div class="event-price">€50 - €140</div>
+                            <a href="event-detail.html" class="buy-btn">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 5 -->
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=400&h=300&fit=crop" alt="Concert">
+                            <input type="checkbox" id="cat-fav-5" class="favorite-checkbox">
+                            <label for="cat-fav-5" class="favorite-btn">♡</label>
+                            <span class="event-badge">Concert</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="event-title">Jazz Night Live</div>
+                            <div class="event-info">📍 Blue Note Club<br>📅 Aug 28, 2023 • 9:30 PM</div>
+                            <div class="event-price">€30 - €65</div>
+                            <a href="event-detail.html" class="buy-btn">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 6 -->
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=300&fit=crop" alt="Concert">
+                            <input type="checkbox" id="cat-fav-6" class="favorite-checkbox">
+                            <label for="cat-fav-6" class="favorite-btn">♡</label>
+                            <span class="event-badge">Concert</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="event-title">Rock Legends Tour</div>
+                            <div class="event-info">📍 O2 Arena<br>📅 Aug 30, 2023 • 7:00 PM</div>
+                            <div class="event-price">€60 - €180</div>
+                            <a href="event-detail.html" class="buy-btn">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 7 -->
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="https://images.unsplash.com/photo-1511735111819-9a3f7709049c?w=400&h=300&fit=crop" alt="Concert">
+                            <input type="checkbox" id="cat-fav-7" class="favorite-checkbox">
+                            <label for="cat-fav-7" class="favorite-btn">♡</label>
+                            <span class="event-badge">Concert</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="event-title">Electronic Dreams</div>
+                            <div class="event-info">📍 Ministry of Sound<br>📅 Sep 2, 2023 • 10:00 PM</div>
+                            <div class="event-price">€35 - €70</div>
+                            <a href="event-detail.html" class="buy-btn">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 8 -->
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&h=300&fit=crop" alt="Concert">
+                            <input type="checkbox" id="cat-fav-8" class="favorite-checkbox">
+                            <label for="cat-fav-8" class="favorite-btn">♡</label>
+                            <span class="event-badge">Concert</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="event-title">Summer Music Festival</div>
+                            <div class="event-info">📍 Hyde Park<br>📅 Aug 25, 2023 • 2:00 PM</div>
+                            <div class="event-price">€75 - €200</div>
+                            <a href="event-detail.html" class="buy-btn">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <div class="newsletter-left">
+                <h2>Stay in touch with us</h2>
+                <form action="/subscribe" method="POST" class="newsletter-form">
+                    <input type="email" name="email" placeholder="Your email address" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">→</button>
+                </form>
+                <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">📷</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>About us</h3>
+                    <a href="about.html">About</a>
+                    <a href="#">Press</a>
+                    <a href="#">Media Kit</a>
+                    <a href="#">Careers</a>
+                    <a href="#">News</a>
+                    <a href="#">Support</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Snapchat</a>
+                </div>
+                <div class="footer-column">
+                    <h3>For organizers</h3>
+                    <a href="#">Partnership</a>
+                    <a href="#">Collaboration</a>
+                    <a href="#">List your event</a>
+                    <a href="#">For businesses</a>
+                    <a href="#">Business support</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-brand">Ticketist</div>
+    </footer>
+</body>
+</html>

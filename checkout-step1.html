@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Tickets | Ticketist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Ticketist</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="browse-events.html">Browse events</a>
+            <a href="help.html">Help</a>
+            <button class="sign-in-btn">Sign in</button>
+        </div>
+    </nav>
+
+    <section class="checkout-section">
+        <div class="checkout-container">
+            <!-- Progress Steps -->
+            <div class="progress-steps">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <span>Tickets</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <span>Details</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span>Payment</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <span>Confirm</span>
+                </div>
+            </div>
+
+            <div class="checkout-content">
+                <!-- Event Info -->
+                <div class="checkout-main">
+                    <div class="event-info-card">
+                        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&h=400&fit=crop" alt="Event">
+                        <div class="event-info-details">
+                            <h1>Echoes of Euphoria (DE)</h1>
+                            <div class="event-meta-info">
+                                <p>📅 Thursday, August 17, 2023 at 8:00 PM</p>
+                                <p>📍 Ber City Stadium, Berlin, Germany</p>
+                                <p>🎫 Capacity: 25,000 people</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ticket Selection -->
+                    <div class="checkout-card">
+                        <h2>Select Your Tickets</h2>
+                        <p class="card-subtitle">Choose the number and type of tickets you'd like to purchase</p>
+                        
+                        <form action="checkout-step2.html" method="GET">
+                            <div class="ticket-selection-list">
+                                <!-- General Admission -->
+                                <div class="ticket-type-card">
+                                    <div class="ticket-type-header">
+                                        <div>
+                                            <h3>General Admission</h3>
+                                            <p class="ticket-description">Standing area, first come first served</p>
+                                        </div>
+                                        <div class="ticket-type-price">€45.00</div>
+                                    </div>
+                                    <div class="ticket-features">
+                                        <span class="feature">✓ General Access</span>
+                                        <span class="feature">✓ Bar & Food Available</span>
+                                        <span class="feature">✓ Standard Entry</span>
+                                    </div>
+                                    <div class="ticket-quantity-selector">
+                                        <label>Quantity:</label>
+                                        <input type="number" name="general_qty" value="0" min="0" max="10" class="qty-input">
+                                    </div>
+                                </div>
+
+                                <!-- VIP Standing -->
+                                <div class="ticket-type-card featured">
+                                    <span class="popular-badge">Most Popular</span>
+                                    <div class="ticket-type-header">
+                                        <div>
+                                            <h3>VIP Standing</h3>
+                                            <p class="ticket-description">Premium standing area closer to the stage</p>
+                                        </div>
+                                        <div class="ticket-type-price">€85.00</div>
+                                    </div>
+                                    <div class="ticket-features">
+                                        <span class="feature">✓ Premium Zone Access</span>
+                                        <span class="feature">✓ Dedicated Bar</span>
+                                        <span class="feature">✓ Fast Track Entry</span>
+                                        <span class="feature">✓ Exclusive Merchandise</span>
+                                    </div>
+                                    <div class="ticket-quantity-selector">
+                                        <label>Quantity:</label>
+                                        <input type="number" name="vip_qty" value="0" min="0" max="10" class="qty-input">
+                                    </div>
+                                </div>
+
+                                <!-- Premium Seating -->
+                                <div class="ticket-type-card">
+                                    <div class="ticket-type-header">
+                                        <div>
+                                            <h3>Premium Seating</h3>
+                                            <p class="ticket-description">Reserved seats with best views</p>
+                                        </div>
+                                        <div class="ticket-type-price">€150.00</div>
+                                    </div>
+                                    <div class="ticket-features">
+                                        <span class="feature">✓ Reserved Seating</span>
+                                        <span class="feature">✓ VIP Lounge Access</span>
+                                        <span class="feature">✓ Complimentary Drinks</span>
+                                        <span class="feature">✓ Meet & Greet Pass</span>
+                                    </div>
+                                    <div class="ticket-quantity-selector">
+                                        <label>Quantity:</label>
+                                        <input type="number" name="premium_qty" value="0" min="0" max="10" class="qty-input">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="event-detail.html" class="btn-outline btn-large">Back to Event</a>
+                                <button type="submit" class="btn-primary btn-large">Continue to Details</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Order Summary Sidebar -->
+                <div class="checkout-sidebar">
+                    <div class="order-summary">
+                        <h2>Order Summary</h2>
+                        
+                        <div class="summary-event">
+                            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=100&h=100&fit=crop" alt="Event">
+                            <div>
+                                <h3>Echoes of Euphoria</h3>
+                                <p>Aug 17, 2023 • 8:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="summary-tickets">
+                            <h3>Selected Tickets</h3>
+                            <p class="no-tickets">No tickets selected yet</p>
+                        </div>
+
+                        <div class="summary-total">
+                            <div class="total-row">
+                                <span>Total</span>
+                                <span class="total-amount">€0.00</span>
+                            </div>
+                        </div>
+
+                        <div class="trust-badges">
+                            <div class="badge">
+                                <span class="badge-icon">🔒</span>
+                                <span>Secure Checkout</span>
+                            </div>
+                            <div class="badge">
+                                <span class="badge-icon">🎫</span>
+                                <span>Instant Delivery</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-brand">Ticketist</div>
+    </footer>
+</body>
+</html>

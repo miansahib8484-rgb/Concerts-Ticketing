@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticketist - Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="help.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Ticketist</div>
+        <div class="nav-links">
+            <a href="index.html">Browse events</a>
+            <a href="help.html" class="active-link">Contact Us</a> 
+            <a href="signup.html" class="sign-in-btn">Sign in</a>
+        </div>
+    </nav>
+
+    <section class="contact-hero">
+        <h1>Get in Touch</h1>
+        <p>We're here to help! Fill out the form below or use our direct contact methods.</p>
+    </section>
+
+    <section class="contact-section section">
+        <div class="contact-grid">
+            
+            <div class="contact-form-container">
+                <h2>Send Us a Message</h2>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="" disabled selected>Select a subject</option>
+                            <option value="booking">Booking/Ticket Inquiry</option>
+                            <option value="venue">Venue Partnership</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="tech">Technical Support</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="buy-btn submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info-container">
+                <h2>Contact Information</h2>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Our Main Office</h4>
+                        <p>FOR EXACT LOCATIONN CONTACT US <br>LAHORE</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Phone Support</h4>
+                        <p>+92 340 7327059<br>Mon - Fri, 9:00 AM - 9:00 PM (EST)</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email Support</h4>
+                        <p>miansahib8484@gmail.com<br>Response within 24 hours</p>
+                    </div>
+                </div>
+
+                <h2 class="social-header">Connect With Us</h2>
+                <div class="social-links contact-social">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-brand">Ticketist &copy; 2025</div>
+    </footer>
+</body>
+</html>

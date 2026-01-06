@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Details | Ticketist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Ticketist</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="browse-events.html">Browse events</a>
+            <a href="help.html">Help</a>
+            <button class="sign-in-btn">Sign in</button>
+        </div>
+    </nav>
+
+    <section class="checkout-section">
+        <div class="checkout-container">
+            <!-- Progress Steps -->
+            <div class="progress-steps">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <span>Tickets</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <span>Details</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span>Payment</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <span>Confirm</span>
+                </div>
+            </div>
+
+            <div class="checkout-content">
+                <!-- Main Content -->
+                <div class="checkout-main">
+                    <!-- Contact Information -->
+                    <div class="checkout-card">
+                        <h2>Contact Information</h2>
+                        <p class="card-subtitle">We'll send your tickets to this email</p>
+                        <form action="checkout-step3.html" method="GET">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name *</label>
+                                    <input type="text" id="first-name" name="first_name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name *</label>
+                                    <input type="text" id="last-name" name="last_name" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                    </div>
+
+                    <!-- Billing Address -->
+                    <div class="checkout-card">
+                        <h2>Billing Address</h2>
+                        <p class="card-subtitle">Required for payment processing</p>
+                            <div class="form-group">
+                                <label for="address">Street Address *</label>
+                                <input type="text" id="address" name="address" placeholder="123 Main Street" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City *</label>
+                                    <input type="text" id="city" name="city" placeholder="London" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="postal">Postal Code *</label>
+                                    <input type="text" id="postal" name="postal" placeholder="SW1A 1AA" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country *</label>
+                                <select id="country" name="country" required>
+                                    <option value="">Select Country</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="US">United States</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="FR">France</option>
+                                    <option value="ES">Spain</option>
+                                </select>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="checkout-step1.html" class="btn-outline btn-large">Back</a>
+                                <button type="submit" class="btn-primary btn-large">Continue to Payment</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="checkout-sidebar">
+                    <div class="order-summary">
+                        <h2>Order Summary</h2>
+                        
+                        <div class="event-summary">
+                            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=150&h=150&fit=crop" alt="Event">
+                            <div class="event-summary-info">
+                                <h3>Echoes of Euphoria (DE)</h3>
+                                <p>📅 Thursday, August 17, 2023</p>
+                                <p>⏰ 8:00 PM</p>
+                                <p>📍 Ber City Stadium</p>
+                            </div>
+                        </div>
+
+                        <div class="ticket-breakdown">
+                            <h3>Tickets</h3>
+                            <div class="ticket-item">
+                                <div class="ticket-item-info">
+                                    <span class="ticket-name">General Admission</span>
+                                    <span class="ticket-quantity">x2</span>
+                                </div>
+                                <span class="ticket-price">€90.00</span>
+                            </div>
+                            <div class="ticket-item">
+                                <div class="ticket-item-info">
+                                    <span class="ticket-name">VIP Standing</span>
+                                    <span class="ticket-quantity">x1</span>
+                                </div>
+                                <span class="ticket-price">€85.00</span>
+                            </div>
+                        </div>
+
+                        <div class="price-breakdown">
+                            <div class="price-row">
+                                <span>Subtotal</span>
+                                <span>€175.00</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Service Fee</span>
+                                <span>€10.50</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Tax (VAT 19%)</span>
+                                <span>€35.24</span>
+                            </div>
+                            <div class="price-row total">
+                                <span>Total</span>
+                                <span>€220.74</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-brand">Ticketist</div>
+    </footer>
+</body>
+</html>
